@@ -3,7 +3,7 @@ USE ROLE accountadmin;
 
 /*--
 database, schema and warehouse creation
---*/
+------------*/
 
 
 -- create tasty_bytes database
